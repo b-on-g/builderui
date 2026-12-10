@@ -647,7 +647,7 @@ declare namespace $ {
      * Gap in CSS
      * @see https://page.hyoo.ru/#!=msdb74_bm7nsq
      */
-    let $mol_gap: Record<"text" | "blur" | "block" | "page" | "space" | "round" | "emoji", $mol_style_func<"var", unknown>>;
+    let $mol_gap: Record<"text" | "blur" | "page" | "block" | "space" | "round" | "emoji", $mol_style_func<"var", unknown>>;
 }
 
 declare namespace $ {
@@ -45618,7 +45618,7 @@ declare namespace $ {
 		ReturnType< $mol_frame['title'] >
 	>
 	type $mol_frame__uri_giper_baza_app_3 = $mol_type_enforce<
-		string
+		ReturnType< $giper_baza_app['info_page'] >
 		,
 		ReturnType< $mol_frame['uri'] >
 	>
@@ -45640,6 +45640,7 @@ declare namespace $ {
 	export class $giper_baza_app extends $mol_book2_catalog {
 		Source( ): $mol_link_source
 		Status( ): $giper_baza_status
+		info_page( next?: string ): string
 		Info( ): $mol_frame
 		Glob( ): $giper_baza_glob_book
 		Stat( ): $giper_baza_app_stat_list
@@ -45662,6 +45663,7 @@ declare namespace $ {
 declare namespace $.$$ {
     class $giper_baza_app extends $.$giper_baza_app {
         auto(): never[];
+        info_page(next?: string): string;
     }
 }
 
