@@ -1,6 +1,6 @@
 {
   "name": "bog_builderui_studio",
-  "version": "0.0.1",
+  "version": "0.0.20261221163023",
   "exports": {
     "node": {
       "import": "./node.mjs",
@@ -14,6 +14,10 @@
   "module": "./web.mjs",
   "browser": "./web.js",
   "types": "./web.d.ts",
+  "dependencies": {
+    "autoinstall": "*",
+    "jsdom": "*"
+  },
   "keywords": [
     "$bog_builderui_studio",
     "$bog_builderui",
@@ -287,9 +291,5 @@
     "$bog_builderui_gallery",
     "$bog_builderui_dialog",
     "$bog_builderui_router"
-  ],
-  "dependencies": {
-    "autoinstall": "*",
-    "jsdom": "*"
-  }
+  ]
 }
